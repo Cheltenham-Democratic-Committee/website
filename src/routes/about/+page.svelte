@@ -1,23 +1,25 @@
 <div id="about">
 	<p>
 		The Cheltenham Democratic Committee is a political organization based in Cheltenham Township (<a
-			href="https://slifty.github.io/cheltenham-ward-map/">Ward Map</a
-		>). We are dedicated to promoting and supporting the Democratic Party's values and candidates in
-		our community.
+			href="https://slifty.github.io/cheltenham-ward-map/"
+		>
+			Ward Map
+		</a>). We are dedicated to promoting and supporting the Democratic Party's values and candidates
+		in our community.
 	</p>
 </div>
 
 <h2>Governing Documents</h2>
 <ul>
 	<li>
-		<a href="https://drive.google.com/file/d/1ZJEcmW1WzSVdmhr1hD00SqF4AM5AyUPY/view?usp=sharing"
-			>Bylaws</a
-		>
+		<a href="https://drive.google.com/file/d/1ZJEcmW1WzSVdmhr1hD00SqF4AM5AyUPY/view?usp=sharing">
+			Bylaws
+		</a>
 	</li>
 	<li>
-		<a href="https://drive.google.com/file/d/1lLn6gO21Mj4C40gsv7qEL3Y1h54oUG0Z/view?usp=sharing"
-			>Conflict of Interest Policy</a
-		>
+		<a href="https://drive.google.com/file/d/1lLn6gO21Mj4C40gsv7qEL3Y1h54oUG0Z/view?usp=sharing">
+			Conflict of Interest Policy
+		</a>
 	</li>
 </ul>
 
@@ -241,26 +243,28 @@
 <ul>
 	<li><a href="https://www.cheltenham.org/domain/180">School Board</a></li>
 	<li>
-		<a href="https://www.cheltenhamtownship.org/pview.aspx?id=2426&catid=26#gsc.tab=0"
-			>Township Commissioners</a
-		>
+		<a href="https://www.cheltenhamtownship.org/pview.aspx?id=2426&catid=26#gsc.tab=0">
+			Township Commissioners
+		</a>
 	</li>
 	<li>
-		<a href="https://www.cheltenhamtownship.org/pview.aspx?id=2423#gsc.tab=0"
-			>Finance Officer Melvin Pitts</a
-		>
+		<a href="https://www.cheltenhamtownship.org/pview.aspx?id=2423#gsc.tab=0">
+			Finance Officer Melvin Pitts
+		</a>
 	</li>
 	<li>
 		<a
 			href="https://www.legis.state.pa.us/cfdocs/legis/home/member_information/house_bio.cfm?id=1914"
-			>PA State Representative Napoleon Nelson</a
 		>
+			PA State Representative Napoleon Nelson
+		</a>
 	</li>
 	<li>
 		<a
 			href="https://www.legis.state.pa.us/cfdocs/legis/home/member_information/senate_bio.cfm?id=1689"
-			>PA State Senator Art Haywood</a
 		>
+			PA State Senator Art Haywood
+		</a>
 	</li>
 	<li><a href="https://dean.house.gov/biography">Congresswoman Madeleine Deane</a></li>
 	<li><a href="https://www.fetterman.senate.gov/">U.S. Senator John Fetterman</a></li>
