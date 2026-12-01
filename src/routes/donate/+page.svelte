@@ -7,16 +7,19 @@
 				<a
 					id="paypal"
 					class="button"
-					href="https://www.paypal.com/donate/?hosted_button_id=Z354YKMF6QV9L">Donate via PayPal</a
+					href="https://www.paypal.com/donate/?hosted_button_id=Z354YKMF6QV9L"
 				>
+					Donate via PayPal
+				</a>
 			</li>
 			<li>
 				<a
 					id="actblue"
 					class="button"
 					href="https://secure.actblue.com/donate/democratic-party-of-cheltenham-township"
-					>Donate via ActBlue</a
 				>
+					Donate via ActBlue
+				</a>
 			</li>
 		</ul>
 	</li>

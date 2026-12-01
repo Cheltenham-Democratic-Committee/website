@@ -113,14 +113,14 @@
 		<a href="https://www.vote.pa.gov/Pages/default.aspx">PA voting and election information</a>
 	</li>
 	<li>
-		<a href="https://www.pavoterservices.pa.gov/Pages/VoterRegistrationApplication.aspx"
-			>Register to vote</a
-		>
+		<a href="https://www.pavoterservices.pa.gov/Pages/VoterRegistrationApplication.aspx">
+			Register to vote
+		</a>
 	</li>
 	<li>
-		<a href="https://www.vote.pa.gov/Voting-in-PA/Pages/Mail-and-Absentee-Ballot.aspx"
-			>Apply for a mail-in or absentee ballot</a
-		>
+		<a href="https://www.vote.pa.gov/Voting-in-PA/Pages/Mail-and-Absentee-Ballot.aspx">
+			Apply for a mail-in or absentee ballot
+		</a>
 	</li>
 </ul>
 

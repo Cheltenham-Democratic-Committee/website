@@ -14,9 +14,9 @@
 
 <div id="actions">
 	<div>
-		<a class="ml-onclick-form button" href="/" onclick={() => window.ml('show', 'sdV778', true)}
-			>Join our mailing list</a
-		>
+		<a class="ml-onclick-form button" href="/" onclick={() => window.ml('show', 'sdV778', true)}>
+			Join our mailing list
+		</a>
 	</div>
 	<div>
 		<a class="button" href="/donate">Donate</a>
