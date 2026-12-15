@@ -1,5 +1,7 @@
 <script>
 	import Meetings from '#lib/Meetings.svelte';
+
+	const mailingListButton = `<a class="ml-onclick-form button" href="/" onclick="ml('show', 'sdV778', true)">Join our mailing list</a>`;
 </script>
 
 <svelte:head>
@@ -14,9 +16,8 @@
 
 <div id="actions">
 	<div>
-		<a class="ml-onclick-form button" href="/" onclick={() => window.ml('show', 'sdV778', true)}
-			>Join our mailing list</a
-		>
+		<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+		{@html mailingListButton}
 	</div>
 	<div>
 		<a class="button" href="/donate">Donate</a>
@@ -32,7 +33,7 @@
 		flex-wrap: wrap;
 		justify-content: space-evenly;
 	}
-	#actions a {
+	#actions :global(a) {
 		width: 300px;
 		margin: 5px;
 	}
